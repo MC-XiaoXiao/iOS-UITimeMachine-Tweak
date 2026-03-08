@@ -1,0 +1,9 @@
+Package: com.xiaoxiao.uitimemachine
+Name: UITimeMachine
+Version: 0.0.1
+Architecture: iphoneos-arm
+Description: 在设备上重温 iOS 历代界面
+Maintainer: xiaoxiao
+Author: xiaoxiao
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
